@@ -4,13 +4,16 @@ client/node_modules/
 server/node_modules/
 
 # Build artifacts
+dist/
 client/dist/
 client/dist-ssr/
+server/dist/
 
 # Environment configurations and secrets
 .env
 .env.local
 server/.env
+client/.env
 
 # Log files
 logs/

@@ -1,4 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 12">
-  <path d="M2,8 L22,8 L20,3 L15,3 L14,1 L10,1 L9,3 L4,3 Z" fill="#1B4F72" />
-  <rect x="1" y="9" width="22" height="2" rx="1" fill="#1B4F72" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="14" fill="#061019"/>
+  <rect x="2.5" y="2.5" width="59" height="59" rx="11.5" stroke="#D4A359" stroke-opacity="0.45" stroke-width="1.5"/>
+  <!-- Outer compass ring -->
+  <circle cx="32" cy="32" r="22" stroke="#D4A359" stroke-opacity="0.35" stroke-width="1.25" stroke-dasharray="3 3"/>
+  <circle cx="32" cy="32" r="15" stroke="#2DD4BF" stroke-opacity="0.25" stroke-width="1"/>
+  <!-- 4 cardinal compass needles -->
+  <path d="M32 6L35.2 26L32 29L28.8 26L32 6Z" fill="#E8C07D"/>
+  <path d="M32 58L34.5 39L32 36L29.5 39L32 58Z" fill="#D4A359" fill-opacity="0.55"/>
+  <path d="M6 32L24 29.5L27 32L24 34.5L6 32Z" fill="#D4A359" fill-opacity="0.55"/>
+  <path d="M58 32L40 29.5L37 32L40 34.5L58 32Z" fill="#D4A359" fill-opacity="0.55"/>
+  <!-- Center vessel crest -->
+  <path d="M21 36.5H43L40.5 32.5H35.5L34.5 30H29.5L28.5 32.5H23.5L21 36.5Z" fill="#E8EEF5"/>
+  <path d="M18 39.5C22.5 41.2 27.2 41.2 32 39.5C36.8 37.8 41.5 37.8 46 39.5" stroke="#2DD4BF" stroke-width="1.8" stroke-linecap="round"/>
 </svg>
